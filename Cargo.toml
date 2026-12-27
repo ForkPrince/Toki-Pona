@@ -1,0 +1,13 @@
+[package]
+name = "toki-pona"
+version = "0.1.0"
+edition = "2021"
+license = "0BSD"
+
+[dependencies]
+candle-core = "=0.11.1"
+candle-nn = "=0.11.1"
+serde_json = "=1.0.157"
+
+[profile.release]
+strip = true
