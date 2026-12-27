@@ -7,7 +7,7 @@ RUN apk add --no-cache musl-dev
 COPY Cargo.toml Cargo.lock ./
 COPY src ./src
 
-RUN RUSTFLAGS="-C target-feature=+crt-static" cargo build --release --locked
+RUN cargo build --release --locked
 
 FROM alpine:3.23@sha256:469c9ea410b9215eaee7976ba6c0639039b444be8e5d638f7abbada189971eb2 AS models
 
